@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  title: MyString
+  estimated_hours: 1
+  deadline: 2026-07-07
+  priority: 1
+  completed: false
+
+two:
+  title: MyString
+  estimated_hours: 1
+  deadline: 2026-07-07
+  priority: 1
+  completed: false
